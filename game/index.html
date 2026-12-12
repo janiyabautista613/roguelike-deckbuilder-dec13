@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Glass Tide — a deep-sea salvage deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sea-bg" aria-hidden="true">
+  <div class="ray ray-a"></div><div class="ray ray-b"></div><div class="ray ray-c"></div>
+  <div id="bubbles"></div>
+  <svg id="seabed" viewBox="0 0 1280 220" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,150 L120,110 L260,145 L420,95 L600,140 L760,100 L930,150 L1090,105 L1280,145 L1280,220 L0,220 Z" fill="#04141f"/>
+    <path d="M0,185 L200,150 L430,180 L680,145 L920,182 L1120,152 L1280,180 L1280,220 L0,220 Z" fill="#020b12"/>
+  </svg>
+</div>
+<main id="stage" aria-label="The Glass Tide game stage"></main>
+<div id="floaters" aria-hidden="true"></div>
+<div id="modal-root"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
